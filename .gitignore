@@ -1,0 +1,30 @@
+# Compiled binaries
+*.exe
+*.obj
+*.o
+
+# Third-party libraries (can be re-downloaded)
+freeglut/
+freeglut.dll
+include/
+lib/
+
+# LaTeX documentation
+BookChapter.tex
+
+# Large video recordings
+*.mp4
+
+# IDE / Editor settings
+.vscode/
+
+# Empty directories
+src/
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Gemini AI assistant data
+.gemini/
